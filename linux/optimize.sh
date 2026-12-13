@@ -9,7 +9,7 @@
 #   extensions (uBlock Origin Lite & Auto Tab Discard).
 #
 # Usage:
-#   curl -fsSL https://githubusercontent.com | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/aliOSman33/Chrome-Optimizer-Pack/refs/heads/main/linux/optimize.sh | sudo bash
 # ==============================================================================
 
 set -e
