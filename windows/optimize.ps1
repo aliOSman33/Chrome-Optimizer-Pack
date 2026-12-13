@@ -5,7 +5,7 @@
     Applies official Google Chrome enterprise policies to reduce RAM/CPU usage,
     clears bloated cache directories, and queues lightweight performance extensions.
 .USAGE
-    irm https://githubusercontent.com | iex
+    irm https://raw.githubusercontent.com/aliOSman33/Chrome-Optimizer-Pack/refs/heads/main/windows/optimize.ps1 | iex
 #>
 
 param (
