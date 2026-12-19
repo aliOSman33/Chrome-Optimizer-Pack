@@ -1,4 +1,5 @@
 # Chrome Optimizer Pack
+![Chrome Optimizer Pack Preview](assets/preview.png)
 
 A lightweight, one-click optimization script and extension pack for **Google Chrome** (and **Chromium** on Linux). Built to reduce RAM/CPU usage and eliminate background bloat without third-party executables.
 
